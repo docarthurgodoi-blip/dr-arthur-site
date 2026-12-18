@@ -53,9 +53,9 @@
     '.ag-card h3{font-size:19px;margin:0 0 10px;color:#062a33}',
     '.ag-card p{font-size:16px;line-height:1.6;color:#40565e;margin:0}',
     '.ag-alt{background:#ece5d5}',
-    '.ag-doctor{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}',
-    '.ag-doctor .ag-photo{border-color:#c7ced1;background:#fffdf8}',
-    '.ag-doctor .ag-photo img{height:520px}',
+    '.ag-doctor{display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:center}',
+    '.ag-doctor .ag-photo{border-color:#c7ced1;background:#fffdf8;max-width:280px;width:100%}',
+    '.ag-doctor .ag-photo img{height:320px;object-position:center 18%}',
     '.ag-doctor p{font-size:18px;line-height:1.7;color:#40565e;margin:0 0 18px}',
     '.ag-crm{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#7d929a}',
     '.ag-cta{background:linear-gradient(150deg,#062a33,#0a3a45);color:#f6f1e7;text-align:center}',
@@ -75,7 +75,7 @@
     '.q19-main{background:#0a3a45!important;color:#f6f1e7!important}',
     '.q19-pause p,.q19-report p,.q19-report li{color:#40565e!important}',
     '.q19-report h3{color:#5d737a!important}',
-    '@media(max-width:860px){.ag-hero-grid,.ag-doctor{grid-template-columns:1fr;gap:36px;padding:52px 0 60px}.ag-steps{grid-template-columns:1fr}.ag-hero h1{font-size:40px}.ag-section{padding:60px 0}.ag-section h2{font-size:32px}.ag-photo img,.ag-doctor .ag-photo img{height:420px}.ag-nav a.ag-link{display:none}.ag-nav .ag-btn{padding:10px 16px;font-size:14px}}'
+    '@media(max-width:860px){.ag-hero-grid,.ag-doctor{grid-template-columns:1fr;gap:36px;padding:52px 0 60px}.ag-steps{grid-template-columns:1fr}.ag-hero h1{font-size:40px}.ag-section{padding:60px 0}.ag-section h2{font-size:32px}.ag-photo img{height:420px}.ag-doctor .ag-photo{max-width:230px;margin:0 auto}.ag-doctor .ag-photo img{height:260px}.ag-nav a.ag-link{display:none}.ag-nav .ag-btn{padding:10px 16px;font-size:14px}}'
   ].join('\n');
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   var html =
@@ -111,9 +111,9 @@
     '<section class="ag-section" id="medico"><div class="ag-wrap ag-doctor">' +
       '<div class="ag-photo"><img src="' + doctorPhoto + '" alt="Retrato do Dr. Arthur Godoi"></div><div>' +
       '<p class="ag-kicker">O médico</p><h2>Dr. Arthur Godoi</h2>' +
-      '<p>Você é atendido diretamente pelo Dr. Arthur, do primeiro contato ao acompanhamento. A consulta é um espaço de escuta: entender o que a queda de cabelo significa para você, alinhar expectativas realistas e explicar benefícios, limites e riscos de cada possibilidade.</p>' +
-      '<p>A decisão é sempre compartilhada. Se o melhor para o seu caso for esperar, tratar clinicamente ou não intervir, é isso que você vai ouvir.</p>' +
-      '<p class="ag-crm">CRM/SC 38979 · Itajaí e Balneário Camboriú</p>' +
+      '<p class="ag-crm">Médico. CRM/SC 38979.</p>' +
+      '<p>Antes de propor qualquer procedimento, eu estudo o seu caso por inteiro: padrão de perda, área doadora, anatomia facial e o que você espera recuperar. Só então definimos, juntos, se o caminho é transplante, tratamento clínico ou aguardar.</p>' +
+      '<p>A imagem de um homem fala antes dele. Meu trabalho é fazer com que ela volte a falar a seu favor, com naturalidade.</p>' + '<p class="ag-crm">Itajaí · Balneário Camboriú.</p>' +
       '<p><a href="' + insta + '" target="_blank" rel="noopener">Instagram @dr.arthurgodoi</a></p>' +
       '</div></div></section>' +
     '<section class="ag-section ag-cta" id="agendar"><div class="ag-wrap">' +
