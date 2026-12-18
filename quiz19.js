@@ -1,3 +1,4 @@
+var s=document.createElement('script');s.src='site.js';document.head.appendChild(s);
 (function () {
   var qs = [
     ['Qual é a sua faixa de idade?', ['Até 25 anos', '26 a 35 anos', '36 a 45 anos', '46 a 55 anos', 'Mais de 55 anos'], 'Idade'],
